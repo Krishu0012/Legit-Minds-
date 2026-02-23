@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Legit Minds - Legal Solutions & Settlement Consultants">
+  <meta property="og:description" content="Mumbai's trusted legal firm specializing in off-court settlements and comprehensive legal solutions. Expert legal consultants delivering results.">
+  <meta property="og:type" content="website">
+  <title>Legit Minds - Legal Solutions & Settlement Consultants | Mumbai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --primary: #1e3a5f;
+      --primary-light: #2d4a6f;
+      --accent: #d4a54a;
+      --accent-light: #e8c57a;
+      --foreground: #1a2633;
+      --muted: #64748b;
+      --muted-bg: #f8fafc;
+      --border: #e2e8f0;
+      --white: #ffffff;
+      --green: #10b981;
+      --green-light: #d1fae5;
+      --blue: #3b82f6;
+      --blue-light: #dbeafe;
+      --amber: #f59e0b;
+      --amber-light: #fef3c7;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--foreground);
+      line-height: 1.6;
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 0 1.5rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .container { padding: 0 2rem; }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: 0.5rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: 0 10px 25px -5px rgba(30, 58, 95, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--foreground);
+      border: 2px solid rgba(30, 58, 95, 0.2);
+    }
+
+    .btn-outline:hover {
+      background: rgba(30, 58, 95, 0.05);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--primary);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-white:hover {
+      background: #f8fafc;
+    }
+
+    .btn-lg {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4rem;
+    }
+
+    @media (min-width: 768px) {
+      .navbar-inner { height: 5rem; }
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(30, 58, 95, 0.3);
+    }
+
+    @media (min-width: 768px) {
+      .logo-icon { width: 3rem; height: 3rem; }
+    }
+
+    .logo-icon svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      color: var(--white);
+    }
+
+    @media (min-width: 768px) {
+      .logo-icon svg { width: 1.5rem; height: 1.5rem; }
+    }
+
+    .logo-text h1 {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.025em;
+    }
+
+    @media (min-width: 768px) {
+      .logo-text h1 { font-size: 1.25rem; }
+    }
+
+    .logo-text p {
+      font-size: 0.625rem;
+      color: var(--muted);
+      margin-top: -2px;
+    }
+
+    @media (min-width: 768px) {
+      .logo-text p { font-size: 0.75rem; }
+    }
+
+    .nav-links {
+      display: none;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(26, 38, 51, 0.8);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 6rem 0 4rem;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .hero { padding: 8rem 0 6rem; }
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(30, 58, 95, 0.05), transparent, rgba(212, 165, 74, 0.1));
+    }
+
+    .hero-blob-1 {
+      position: absolute;
+      top: 8rem;
+      left: 2.5rem;
+      width: 16rem;
+      height: 16rem;
+      background: rgba(30, 58, 95, 0.05);
+      border-radius: 50%;
+      filter: blur(48px);
+    }
+
+    .hero-blob-2 {
+      position: absolute;
+      bottom: 5rem;
+      right: 2.5rem;
+      width: 24rem;
+      height: 24rem;
+      background: rgba(212, 165, 74, 0.2);
+      border-radius: 50%;
+      filter: blur(48px);
+    }
+
+    .hero-content {
+      position: relative;
+      display: grid;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr 1fr; }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: rgba(212, 165, 74, 0.2);
+      border: 1px solid rgba(212, 165, 74, 0.3);
+      border-radius: 9999px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-badge svg {
+      width: 1rem;
+      height: 1rem;
+      color: #b45309;
+    }
+
+    .hero-badge span {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #b45309;
+    }
+
+    .hero h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero h1 { font-size: 3rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .hero h1 { font-size: 3.75rem; }
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--muted);
+      max-width: 36rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero-description { font-size: 1.25rem; }
+    }
+
+    .hero-description strong {
+      color: var(--foreground);
+      font-weight: 600;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .hero-buttons { flex-direction: row; }
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      padding-top: 1rem;
+    }
+
+    .stat {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .stat-icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stat-icon.green {
+      background: var(--green-light);
+    }
+
+    .stat-icon.green svg {
+      color: var(--green);
+    }
+
+    .stat-icon.blue {
+      background: var(--blue-light);
+    }
+
+    .stat-icon.blue svg {
+      color: var(--blue);
+    }
+
+    .stat-icon svg {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    .stat-text p:first-child {
+      font-weight: 700;
+      color: var(--foreground);
+    }
+
+    .stat-text p:last-child {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .hero-visual {
+      display: none;
+      position: relative;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-visual { display: block; }
+    }
+
+    .hero-visual-inner {
+      position: relative;
+      width: 100%;
+      max-width: 28rem;
+      margin: 0 auto;
+      aspect-ratio: 1;
+    }
+
+    .hero-visual-main {
+      position: absolute;
+      inset: 2rem;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgba(30, 58, 95, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-visual-main svg {
+      width: 8rem;
+      height: 8rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-card {
+      position: absolute;
+      background: var(--white);
+      border-radius: 1rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .hero-card-1 {
+      top: 0;
+      right: 0;
+    }
+
+    .hero-card-2 {
+      bottom: 1rem;
+      left: 0;
+    }
+
+    .hero-card-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-card-icon.green {
+      background: var(--green-light);
+    }
+
+    .hero-card-icon.green svg {
+      color: var(--green);
+    }
+
+    .hero-card-icon.amber {
+      background: var(--amber-light);
+    }
+
+    .hero-card-icon.amber svg {
+      color: var(--amber);
+    }
+
+    .hero-card-icon svg {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+
+    .hero-card-text p:first-child {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .hero-card-text p:last-child {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Specialization Banner */
+    .banner {
+      padding: 2rem 0;
+      background: linear-gradient(90deg, var(--primary), var(--primary-light), var(--primary));
+      position: relative;
+      overflow: hidden;
+    }
+
+    .banner-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .banner-content {
+        flex-direction: row;
+        gap: 3rem;
+      }
+    }
+
+    .banner-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .banner-item svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      color: var(--accent);
+    }
+
+    .banner-item span {
+      color: var(--white);
+      font-weight: 600;
+      font-size: 1.125rem;
+    }
+
+    .banner-divider {
+      display: none;
+      width: 1px;
+      height: 2rem;
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    @media (min-width: 768px) {
+      .banner-divider { display: block; }
+    }
+
+    /* Services Section */
+    .services {
+      padding: 4rem 0;
+      background: var(--muted-bg);
+    }
+
+    @media (min-width: 768px) {
+      .services { padding: 6rem 0; }
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 48rem;
+      margin: 0 auto 4rem;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: rgba(30, 58, 95, 0.1);
+      border-radius: 9999px;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-badge svg {
+      width: 1rem;
+      height: 1rem;
+      color: var(--primary);
+    }
+
+    .section-badge span {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .section-header h2 {
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .section-header h2 { font-size: 2.25rem; }
+    }
+
+    .section-header p {
+      font-size: 1.125rem;
+      color: var(--muted);
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .service-card {
+      position: relative;
+      background: var(--white);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    .service-card:hover {
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      border-color: rgba(30, 58, 95, 0.3);
+    }
+
+    .service-card.highlight {
+      border-color: var(--accent-light);
+      box-shadow: 0 0 0 2px rgba(212, 165, 74, 0.3);
+    }
+
+    .service-card.highlight:hover {
+      border-color: var(--accent);
+    }
+
+    .specialty-tag {
+      position: absolute;
+      top: -0.75rem;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 0.25rem 0.75rem;
+      background: linear-gradient(135deg, var(--amber), #d97706);
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .service-icon {
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      background: rgba(30, 58, 95, 0.1);
+      color: var(--primary);
+      transition: all 0.3s;
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .service-card.highlight .service-icon {
+      background: linear-gradient(135deg, var(--amber), #d97706);
+      color: var(--white);
+    }
+
+    .service-icon svg {
+      width: 1.75rem;
+      height: 1.75rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* Why Choose Us Section */
+    .why-us {
+      padding: 4rem 0;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .why-us { padding: 6rem 0; }
+    }
+
+    .why-us .section-header h2 {
+      color: var(--white);
+    }
+
+    .why-us .section-header p {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .reasons-grid {
+      display: grid;
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    @media (min-width: 640px) {
+      .reasons-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1024px) {
+      .reasons-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .reason {
+      text-align: center;
+    }
+
+    .reason-icon {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .reason-icon svg {
+      width: 2rem;
+      height: 2rem;
+      color: var(--accent);
+    }
+
+    .reason h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .reason p {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.6;
+    }
+
+    .expertise-box {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 1.5rem;
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .expertise-box { padding: 3rem; }
+    }
+
+    .expertise-content {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .expertise-content { grid-template-columns: 1fr 1fr; }
+    }
+
+    .expertise-content h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .expertise-content h3 { font-size: 1.875rem; }
+    }
+
+    .expertise-content > div > p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .expertise-list {
+      list-style: none;
+    }
+
+    .expertise-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .expertise-list svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .expertise-visual {
+      display: flex;
+      justify-content: center;
+    }
+
+    .expertise-circle {
+      position: relative;
+      width: 12rem;
+      height: 12rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #d97706);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (min-width: 768px) {
+      .expertise-circle { width: 16rem; height: 16rem; }
+    }
+
+    .expertise-circle svg {
+      width: 6rem;
+      height: 6rem;
+      color: var(--white);
+    }
+
+    @media (min-width: 768px) {
+      .expertise-circle svg { width: 8rem; height: 8rem; }
+    }
+
+    .expertise-stat {
+      position: absolute;
+      bottom: -1rem;
+      right: -1rem;
+      background: var(--white);
+      border-radius: 0.75rem;
+      padding: 0.5rem 1rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+
+    .expertise-stat p:first-child {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .expertise-stat p:last-child {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* About Section */
+    .about {
+      padding: 4rem 0;
+    }
+
+    @media (min-width: 768px) {
+      .about { padding: 6rem 0; }
+    }
+
+    .about-grid {
+      display: grid;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .about-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-image {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--muted-bg), rgba(248, 250, 252, 0.5));
+      border-radius: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-image svg {
+      width: 6rem;
+      height: 6rem;
+      color: rgba(30, 58, 95, 0.3);
+    }
+
+    .about-image p {
+      color: var(--muted);
+      margin-top: 1rem;
+    }
+
+    .about-image-inner {
+      text-align: center;
+    }
+
+    .about-card {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--white);
+      border-radius: 1rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .about-card-icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      background: rgba(30, 58, 95, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-card-icon svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      color: var(--primary);
+    }
+
+    .about-card-text p:first-child {
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .about-card-text p:last-child {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .about-content h2 {
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .about-content h2 { font-size: 2.25rem; }
+    }
+
+    .about-content > p {
+      font-size: 1.125rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .about-stat {
+      border-left: 4px solid var(--primary);
+      padding-left: 1rem;
+    }
+
+    .about-stat:last-child {
+      border-color: var(--amber);
+    }
+
+    .about-stat p:first-child {
+      font-size: 1.875rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .about-stat:last-child p:first-child {
+      color: var(--amber);
+    }
+
+    .about-stat p:last-child {
+      color: var(--muted);
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 4rem 0;
+      background: var(--muted-bg);
+    }
+
+    @media (min-width: 768px) {
+      .contact { padding: 6rem 0; }
+    }
+
+    .contact-cards {
+      display: grid;
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 1024px) {
+      .contact-cards { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .contact-card {
+      background: var(--white);
+      border-radius: 1rem;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: box-shadow 0.3s;
+    }
+
+    .contact-card:hover {
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-card-icon {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 1rem;
+      background: rgba(30, 58, 95, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .contact-card-icon svg {
+      width: 2rem;
+      height: 2rem;
+      color: var(--primary);
+    }
+
+    .contact-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-card > p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .contact-card .contact-value {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .contact-cta {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      border-radius: 1.5rem;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .contact-cta { padding: 3rem; }
+    }
+
+    .contact-cta h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .contact-cta h3 { font-size: 1.875rem; }
+    }
+
+    .contact-cta p {
+      color: rgba(255, 255, 255, 0.8);
+      max-width: 42rem;
+      margin: 0 auto 2rem;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--foreground);
+      color: var(--white);
+      padding: 3rem 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-logo-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.5rem;
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .footer-logo-icon svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      color: var(--accent);
+    }
+
+    .footer-logo-text h3 {
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+
+    .footer-logo-text p {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .footer-about p {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.7;
+      max-width: 28rem;
+    }
+
+    .footer-links h4 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-links a,
+    .footer-links span {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom { flex-direction: row; }
+    }
+
+    .footer-bottom p {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* SVG Icons */
+    .icon {
+      display: inline-block;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+        </div>
+        <div class="logo-text">
+          <h1>Legit Minds</h1>
+          <p>Legal Solutions & Consultants</p>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#expertise">Why Us</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="tel:+918384000143" class="btn btn-primary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Get Consultation
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-blob-1"></div>
+    <div class="hero-blob-2"></div>
+    <div class="container hero-content">
+      <div>
+        <div class="hero-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+          <span>Mumbai's Trusted Legal Partner</span>
+        </div>
+        <h1>Expert Legal Solutions, <span>Delivered with Integrity</span></h1>
+        <p class="hero-description">
+          At Legit Minds, we specialize in providing comprehensive legal solutions and act as trusted 
+          settlement consultants. Our expertise in <strong>off-court settlements</strong> helps 
+          clients resolve disputes efficiently while saving time and resources.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary btn-lg">
+            Schedule Consultation
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a href="#services" class="btn btn-outline btn-lg">Our Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-icon green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </div>
+            <div class="stat-text">
+              <p>500+</p>
+              <p>Cases Resolved</p>
+            </div>
+          </div>
+          <div class="stat">
+            <div class="stat-icon blue">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="stat-text">
+              <p>98%</p>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-inner">
+          <div class="hero-visual-main">
+            <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+          </div>
+          <div class="hero-card hero-card-1">
+            <div class="hero-card-icon green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+            </div>
+            <div class="hero-card-text">
+              <p>Settlement Expert</p>
+              <p>Off-Court Resolution</p>
+            </div>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="hero-card-icon amber">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+            </div>
+            <div class="hero-card-text">
+              <p>Trusted Advisors</p>
+              <p>Since Establishment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialization Banner -->
+  <section class="banner">
+    <div class="container banner-content">
+      <div class="banner-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 14-8.5 8.5a2.12 2.12 0 1 1-3-3L11 11"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></svg>
+        <span>Expertise in Off-Court Settlements</span>
+      </div>
+      <div class="banner-divider"></div>
+      <div class="banner-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Quick & Cost-Effective Resolutions</span>
+      </div>
+      <div class="banner-divider"></div>
+      <div class="banner-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+        <span>Confidential & Professional</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+          <span>Our Services</span>
+        </div>
+        <h2>Comprehensive Legal Solutions</h2>
+        <p>From dispute resolution to corporate law, we provide end-to-end legal services tailored to your needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card highlight">
+          <span class="specialty-tag">Our Specialty</span>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+          </div>
+          <h3>Off-Court Settlements</h3>
+          <p>Expert mediation and negotiation to resolve disputes without lengthy court proceedings. Save time, money, and maintain relationships.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+          </div>
+          <h3>Corporate Law</h3>
+          <p>Comprehensive legal support for businesses including company formation, contracts, compliance, and corporate governance.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          </div>
+          <h3>Property & Real Estate</h3>
+          <p>Complete legal assistance for property transactions, title verification, registration, and real estate disputes.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          </div>
+          <h3>Civil Litigation</h3>
+          <p>Strategic representation in civil matters including recovery suits, injunctions, and declaratory proceedings.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Family Law</h3>
+          <p>Sensitive handling of matrimonial disputes, divorce proceedings, custody matters, and inheritance issues.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg>
+          </div>
+          <h3>Documentation & Drafting</h3>
+          <p>Expert drafting of legal documents, agreements, MOUs, power of attorney, and contract reviews.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+          </div>
+          <h3>Labour & Employment</h3>
+          <p>Legal guidance on employment contracts, workplace disputes, and compliance with labour laws.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg>
+          </div>
+          <h3>Consumer Disputes</h3>
+          <p>Representation in consumer forums for product/service complaints and unfair trade practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="expertise" class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Legit Minds?</h2>
+        <p>We combine legal expertise with a practical approach to deliver results that matter.</p>
+      </div>
+      <div class="reasons-grid">
+        <div class="reason">
+          <div class="reason-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Time-Efficient Solutions</h3>
+          <p>Our off-court settlement expertise means faster resolutions, often in weeks rather than years of litigation.</p>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+          </div>
+          <h3>Proven Track Record</h3>
+          <p>500+ successful cases with a 98% client satisfaction rate speaks to our commitment to excellence.</p>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+          </div>
+          <h3>Confidential & Ethical</h3>
+          <p>We maintain strict confidentiality and adhere to the highest ethical standards in all our dealings.</p>
+        </div>
+        <div class="reason">
+          <div class="reason-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Client-Centric Approach</h3>
+          <p>Every case is unique. We provide personalized attention and strategies tailored to your specific needs.</p>
+        </div>
+      </div>
+      <div class="expertise-box">
+        <div class="expertise-content">
+          <div>
+            <h3>Expertise in Off-Court Settlements</h3>
+            <p>
+              Court battles can be lengthy, expensive, and emotionally draining. Our team specializes in 
+              alternative dispute resolution, helping parties reach mutually beneficial agreements through 
+              skilled negotiation and mediation. This approach preserves relationships and delivers faster, 
+              more cost-effective outcomes.
+            </p>
+            <ul class="expertise-list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                Mediation & Negotiation
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                Arbitration Support
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                Settlement Agreements
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                Dispute Prevention
+              </li>
+            </ul>
+          </div>
+          <div class="expertise-visual">
+            <div class="expertise-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+              <div class="expertise-stat">
+                <p>90%+</p>
+                <p>Success Rate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-image">
+          <div class="about-image-inner">
+            <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+            <p>Mumbai, Maharashtra</p>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="about-card-text">
+            <p>Mumbai Based</p>
+            <p>Serving All of Maharashtra</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+          <span>About Us</span>
+        </div>
+        <h2>Your Trusted Legal Partner in Mumbai</h2>
+        <p>
+          Legit Minds is a full-service legal firm based in Mumbai, dedicated to providing 
+          comprehensive legal solutions to individuals and businesses alike. Our team of 
+          experienced legal professionals brings together expertise across multiple practice 
+          areas to deliver results-oriented counsel.
+        </p>
+        <p>
+          What sets us apart is our specialization in off-court settlements and alternative 
+          dispute resolution. We believe that the best legal solution is often one that avoids 
+          the courtroom altogether—saving our clients time, money, and stress while achieving 
+          favorable outcomes.
+        </p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <p>500+</p>
+            <p>Cases Handled</p>
+          </div>
+          <div class="about-stat">
+            <p>98%</p>
+            <p>Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Get in Touch</span>
+        </div>
+        <h2>Schedule a Consultation</h2>
+        <p>Take the first step towards resolving your legal matters. Contact us today for a confidential consultation.</p>
+      </div>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Call Us</h3>
+          <p>Speak directly with our legal team</p>
+          <a href="tel:+918384000143" class="contact-value">+91 8384000143</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h3>Email Us</h3>
+          <p>Send us your queries anytime</p>
+          <a href="mailto:legalenquiry@legitminds.in" class="contact-value">legalenquiry@legitminds.in</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Visit Us</h3>
+          <p>Our office in Mumbai</p>
+          <span class="contact-value">Mumbai, Maharashtra</span>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <h3>Ready to Resolve Your Legal Matters?</h3>
+        <p>
+          Whether you need help with a settlement, legal documentation, or court representation, 
+          our experienced team is here to guide you every step of the way.
+        </p>
+        <a href="tel:+918384000143" class="btn btn-white btn-lg">
+          Book Your Consultation
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+            </div>
+            <div class="footer-logo-text">
+              <h3>Legit Minds</h3>
+              <p>Legal Solutions & Consultants</p>
+            </div>
+          </div>
+          <p>
+            Mumbai's trusted legal firm providing comprehensive legal solutions and specializing 
+            in off-court settlements. We help clients resolve disputes efficiently while maintaining 
+            the highest professional standards.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#expertise">Why Choose Us</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Practice Areas</h4>
+          <ul>
+            <li><span>Off-Court Settlements</span></li>
+            <li><span>Corporate Law</span></li>
+            <li><span>Property & Real Estate</span></li>
+            <li><span>Family Law</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Legit Minds. All rights reserved.</p>
+        <p>Mumbai, Maharashtra, India</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
